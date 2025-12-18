@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Prodrisk / simulation outputs
+Sessions/
+work/
+temp/
+LogFiles/
+
+*.h5
+*.ARCH
+*.CPAR
+*.SIMT
+*.EFI
+*.EOPS
+*.DATA
+*.PRI
+*.TRAN
+*.STAS
+*.EMAR
+*.ENMD
+*.SMAG
+*.dat
+*.txt
+*.DETD
+
+# License (never commit)
+license/
+
+# OS
+.DS_Store
+
